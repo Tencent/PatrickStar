@@ -2,6 +2,12 @@
 
 ![logo](./logo.png)
 
+> [!IMPORTANT]
+> **2026.12 Minimal PyTorch 2.x Re-implementation by AI Agent — [`feifeibear/patrickstar-mini`](https://github.com/feifeibear/patrickstar-mini)**
+>
+> In **December 2026**, the core methods of PatrickStar (Chunk-based Memory Management, Runtime Memory Tracer, Belady's OPT Eviction, Device-Aware Hybrid CPU-GPU AdamW, and ZeRO-DP) were cleanly re-implemented from scratch on modern **PyTorch 2.x** using an **AI Agent** (~900 LOC, zero C++ extensions).  
+> On a single 72 GiB GPU where standard PyTorch OOMs at 13B, [`patrickstar-mini`](https://github.com/feifeibear/patrickstar-mini) trains **LLaMA-7B inside 12.8 GiB**, **LLaMA-13B (55.0 GiB peak, -85.7% steady-state H2D)**, and **LLaMA-30B (30.39B params, 55.9 GiB peak — 6.8× physical VRAM)**.
+
 ### Recent Progress
 See [CHANGE_LOG.md](./CHANGE_LOG.md).
 
